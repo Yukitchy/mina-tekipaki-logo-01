@@ -1,4 +1,6 @@
-# てきぱき ロゴ10案（赤瀬ミナ）
-見比べボード: https://yukitchy.github.io/mina-tekipaki-logo-01/
-- 中身は tools/build.py 1本。`python3 tools/build.py`
-- 撮影: `python3 -m http.server 8841 --bind 127.0.0.1` を立てて `node tools/shot.js`
+# てきぱき ロゴ10案（ChatGPT描き下ろし・赤瀬ミナ）
+ボード: https://yukitchy.github.io/mina-tekipaki-logo-01/
+- 生成: `zsh tools/gen.sh <番号> [追加指示]` → gen/N.png（案の中身は tools/concepts.tsv、3列目が - ならアイコンのみ）
+- 切り分け: `python3 tools/split.py 1 2 …` → out/
+- ボード: `python3 tools/build.py`
+- 実測: `node tools/check.js`
